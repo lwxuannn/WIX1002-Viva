@@ -148,7 +148,7 @@ public class Q3Minesweeper {
                     maxCol = j;
                 }
             }
-        }
+        } 
         System.out.println("Most dangerous safe cell: row " + (maxRow + 1)
                 + ", column " + (maxCol + 1) + " (" + max + " adjacent mine(s))");
     }
