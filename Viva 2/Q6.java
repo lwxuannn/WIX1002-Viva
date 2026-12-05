@@ -302,7 +302,6 @@ public class Q6
             int arrMinutes = (int) Math.floorMod(total, 1440L);
 
             // Display departure information
-            System.out.println();
             System.out.println("Departure: " + describe(depDays, depMinutes, depOffset));
 
             // Display flight duration
