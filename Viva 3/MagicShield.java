@@ -1,6 +1,6 @@
 package viva3_Set_A;
 
-public class Q3 {
+public class MagicShield {
     // Default constants
     private static final double DEFAULT_RADIUS = 1.0;
     private static final double DEFAULT_THICKNESS = 5.0;
