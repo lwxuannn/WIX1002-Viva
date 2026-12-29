@@ -9,9 +9,13 @@ public class Role {
     private String race;
     private int mana;
 
-    // No input given: use default values
-    public Role() {
-        this("Unknown", 18, "Human", 100);
+    // No-argument constructor
+    public Role() 
+    {
+        name = "";
+        age = 0;
+        race = "";
+        mana = 0;
     }
 
     // Values given: store them ("this" means this object's variable)
