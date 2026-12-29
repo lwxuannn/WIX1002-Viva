@@ -6,8 +6,8 @@ public class RoleTest {
     public static void main(String[] args) {
         // role1 uses default values, role2 and role3 use our own values
         Role role1 = new Role();
-        Role role2 = new Role("Arthur", 25, "Human", 150);
-        Role role3 = new Role("Luna", 120, "Elf", 300);
+        Role role2 = new Role("Ali", 25, "Human", 150);
+        Role role3 = new Role("Abu", 120, "Elf", 300);
 
         System.out.println("=== Before using setters ===");
         printRole(role1);
@@ -15,10 +15,10 @@ public class RoleTest {
         printRole(role3);
 
         // Change some values using setters
-        role1.setName("Grom");
+        role1.setName("Upin");
         role1.setRace("Orc");
         role2.setMana(200);
-        role3.setAge(121);
+        role3.setAge(120);
 
         System.out.println();
         System.out.println("=== After using setters ===");
