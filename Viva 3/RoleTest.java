@@ -18,7 +18,7 @@ public class RoleTest {
         role1.setName("Upin");
         role1.setRace("Orc");
         role2.setMana(200);
-        role3.setAge(120);
+        role3.setAge(121);
 
         System.out.println();
         System.out.println("=== After using setters ===");
