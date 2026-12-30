@@ -1,4 +1,4 @@
-package viva3_set_A;
+package viva3_Set_A;
 
 public class MagicShieldTest 
 {
