@@ -23,5 +23,9 @@ jobs:
 
       - name: Compile Java
         run: |
-          mkdir -p out
-          find . -name "*.java" -print0 | xargs -0 javac -d out
+          # Compile each Viva folder separately: they reuse class names (Q1, Q2, ...)
+          for dir in "Viva "*/; do
+            echo "Compiling $dir"
+            mkdir -p "out/$dir"
+            find "$dir" -name "*.java" -print0 | xargs -0 javac -d "out/$dir"
+          done

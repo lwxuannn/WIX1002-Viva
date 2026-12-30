@@ -1,7 +1,7 @@
 //Q5 Cinema Seat Booking
 import java.util.Scanner;
 
-public class Q5CINEMA {
+public class Q5 {
 
     // Main: set up the hall, then keep reading commands until EXIT
     public static void main(String[] args)
